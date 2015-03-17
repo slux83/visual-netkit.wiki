@@ -10,11 +10,10 @@ The Registry offer a directory service to get and init a new plugin passing its 
 The unique way that plugins has to send/receive data with the system is through the proxy, because it is coupled with mappings and other main controllers.
 
 # The Plugin Interface
-{{{
-class PluginInterface
-{
+    class PluginInterface
+    {
         
-public:
+    public:
         virtual ~PluginInterface() {};
         
         /**
@@ -110,39 +109,38 @@ public:
         virtual QPair<PluginProperty*, QString> addProperty(QString propertyIdToAdd,
                         QString parentPropertyUniqueId) = 0;
         
-};
+    };
 
-/**
- * The types of factories
- */
-typedef PluginInterface* createPlugin_t();
-typedef void destroyPlugin_t(PluginInterface*);
-}}}
+    /**
+     * The types of factories
+     */
+    typedef PluginInterface* createPlugin_t();
+    typedef void destroyPlugin_t(PluginInterface*);
+
 
 The most impontant part is the last `typedef`. Each concrete plugin must have two `extern "C"` functions than represents the constructor and the deconstructor of the plugin.
 
 These two function are used by the loader factory (resolving the two simbols *createPlugin* and *destroyPlugin*) to load and destroy instances of your plugin.
 
 A tipical use of these two extern functions is showed:
-{{{
-/* Factory (creator) */
-extern "C" PluginInterface* createPlugin()
-{
-    return new YourContretePluginClass();
-}
 
-/* Factory (destroyer) */
-extern "C" void destroyPlugin(PluginInterface* p)
-{
-        delete p;
-}
-}}}
+    /* Factory (creator) */
+    extern "C" PluginInterface* createPlugin()
+    {
+        return new YourContretePluginClass();
+    }
+
+    /* Factory (destroyer) */
+    extern "C" void destroyPlugin(PluginInterface* p)
+    {
+            delete p;
+    }
 
 Each plugin can be configured by an XML file that contains the plugin description and the properties in a nested structure (n-ari tree)
 
 Here is presented a fac-simile of plugin config file:
-{{{
-<plugin name="Test">
+
+    <plugin name="Test">
         
         <global type="vm" version="1.1" author="Alessio Di Fazio" dependencies="">
                 <![CDATA[This is a test plugin.]]>
@@ -197,19 +195,19 @@ Here is presented a fac-simile of plugin config file:
                 
         </properties>
         
-</plugin>
-}}}
+    </plugin>
+
 
 The property expert class can be used by a plugin and offer some convenient functions to manipulate the n-ary tree structure of properties:
 
-{{{
-class PropertyExpert
-{
-        
-private:
+
+    class PropertyExpert
+    {
+            
+    private:
         //...
 
-public:
+    public:
         PropertyExpert(QString &xmlRes);
         virtual ~PropertyExpert();
         QList<PluginProperty*> buildBaseProperties();
@@ -224,5 +222,4 @@ public:
         // pair: <child name, child id>
         QList< QPair<QString, QString> > getChildsByParentId(QString id);
         QList< QPair<QString, QString> > getRootChilds();
-};
-}}}
+    };
