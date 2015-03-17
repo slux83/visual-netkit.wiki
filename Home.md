@@ -8,9 +8,9 @@ At present, VisualNetkit is only able to open labs that have been configured wit
 
 ### News
  * `[2009-03-22]` VisualNetkit 1.4 is correctly compiled under Qt-4.5 without any changes!
- * `[2009-01-06]` VisualNetkit 1.4 is out! [http://visual-netkit.googlecode.com/svn/tags/1.4/CHANGELOG Changes]
+ * `[2009-01-06]` VisualNetkit 1.4 is out!
  * `[2008-12-05]` Created a static linked binary of visualnetkit 1.1
- * `[2008-09-10]` VisualNetkit 1.1 is out! [Changes](http://visual-netkit.googlecode.com/svn/tags/1.1/CHANGELOG)
+ * `[2008-09-10]` VisualNetkit 1.1 is out!
  * `[2008-08-28]` We are ready to run under Windows XP. [ScreenShot](http://www.capponcino.it/alessio/files/universita/tesi-visual-netkit/visual-netkit-on-windowsXP.png)
  * `[2008-08-22]` New property editor for VisualNetkit @ [youtube video](http://www.youtube.com/watch?v=OEpyObpZw7U)
  * `[2008-08-06]` VisualNetkit 1.0 is OUT!
@@ -28,12 +28,12 @@ At present, VisualNetkit is only able to open labs that have been configured wit
 ===Screenshots===
 Version 1.4
 
-!(http://www.capponcino.it/alessio/files/universita/tesi-visual-netkit/1.4/thumb_visualnetkit-quagga-suite-plugins.jpeg)
+![image](http://www.capponcino.it/alessio/files/universita/tesi-visual-netkit/1.4/thumb_visualnetkit-quagga-suite-plugins.jpeg)
 
 Old version
 
-!(http://www.netkit.org/download/VisualNetkit/screenshots/visualnetkit_network-thumb.png)
-!(http://www.netkit.org/download/VisualNetkit/screenshots/visualnetkit_file_editor-thumb.png)
+![image](http://www.netkit.org/download/VisualNetkit/screenshots/visualnetkit_network-thumb.png)
+![image](http://www.netkit.org/download/VisualNetkit/screenshots/visualnetkit_file_editor-thumb.png)
 
 ***
 http://www.netkit.org ~ http://www.dia.uniroma3.it
