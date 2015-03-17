@@ -10,7 +10,7 @@ The Registry offer a directory service to get and init a new plugin passing its 
 The unique way that plugins has to send/receive data with the system is through the proxy, because it is coupled with mappings and other main controllers.
 
 # The Plugin Interface
-`
+{{{
 class PluginInterface
 {
         
@@ -117,7 +117,7 @@ public:
  */
 typedef PluginInterface* createPlugin_t();
 typedef void destroyPlugin_t(PluginInterface*);
-`
+}}}
 
 The most impontant part is the last `typedef`. Each concrete plugin must have two `extern "C"` functions than represents the constructor and the deconstructor of the plugin.
 
